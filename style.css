@@ -41,6 +41,12 @@ body {
   background-color: #252525;
 }
 
+.videos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
 .rodape {
   grid-area: rodape;
   background-color: #181818;
