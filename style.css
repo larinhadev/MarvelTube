@@ -35,6 +35,7 @@ body {
 .conteudo {
   grid-area: conteudo;
   background-color: #252525;
+  padding: 20px;
 }
 
 .videos {
