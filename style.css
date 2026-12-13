@@ -66,3 +66,33 @@ body {
    width: 70px;
 }
 
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #555;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+.canal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nome-canal{
+  font-size: 14px;
+  color: #AAAAAA;
+  margin: 0;
+}
+
+.detalhes {
+  font-size: 12px;
+  color: #AAAAAA;
+  margin: 0;
+}
