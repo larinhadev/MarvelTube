@@ -96,3 +96,9 @@ body {
   color: #AAAAAA;
   margin: 0;
 }
+
+.video {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
