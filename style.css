@@ -41,11 +41,13 @@ body {
   background-color: #252525;
 }
 
-.video {
+.videos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+}
 
+.video{
   background-color: #303030;
   height: 180px;
   border-radius: 10px;
