@@ -98,7 +98,11 @@ body {
 }
 
 .video {
+  background-color: #303030;
+  border-radius: 10px;
+  padding: 12px;
+
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
