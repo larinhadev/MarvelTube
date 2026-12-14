@@ -52,6 +52,9 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
+
+  height: 260px;
+  box-sizing: border-box;
 }
 
 .rodape {
