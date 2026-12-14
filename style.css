@@ -100,4 +100,19 @@ body {
   margin: 0;
 }
 
-.miniatura {}
+.miniatura {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #181818;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #AAAAAA;
+}
+
+.info-video h3 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
