@@ -30,6 +30,7 @@ body {
 .sidebar {
   grid-area: sidebar;
   background-color: #181818;
+  padding: 15px 10px;
 }
 
 .conteudo {
@@ -129,4 +130,35 @@ body {
   text-decoration: none;
   color: inherit;
   display: block;
+}
+
+.menu-lateral{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-menu {
+  color: #F1F1F1;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.item-menu:hover {
+  background-color: #303030;
+} 
+
+.titulo-menu {
+  font-weight: bold;
+  font-size: 15px;
+  margin: 8px 10px;
+}
+
+.menu-lateral hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #383838;
+  margin: 8px 0;
 }
