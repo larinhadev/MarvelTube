@@ -58,6 +58,7 @@ body {
 .rodape {
   grid-area: rodape;
   background-color: #181818;
+  text-align: center;
 }
 
 .marca{
